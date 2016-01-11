@@ -1,5 +1,8 @@
 Welcome to the owls wiki!
 
+
+#Plot and Styling Examples
+
 #Todo
 
  * write and check docstrings
